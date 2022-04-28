@@ -1,4 +1,4 @@
-Section 1: Day 1 - Beginner - Working with Variables in Python to Manage Data
+## Section 1: Day 1 - Beginner - Working with Variables in Python to Manage Data
 1. What you're going to get from this course
 2. START HERE
 3. Downloadable Resources and Tips for Taking the Course
